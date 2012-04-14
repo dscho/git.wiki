@@ -1,1 +1,1 @@
-This Wiki is my sandbox.
+This Wiki is my sandbox
